@@ -1,4 +1,4 @@
-// navigation.js - Para sa lahat ng HTML files
+// navigation.js - 
 
 // Mobile menu toggle
 document.addEventListener('DOMContentLoaded', function() {
